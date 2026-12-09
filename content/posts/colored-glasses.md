@@ -11,8 +11,8 @@ tags:
   - یادداشتهای شخصی
   - شعر
 categories:
-  - یادداشتها
-  - سرودهها
+  - یادداشت‌ها
+  - سروده‌ها
 cover:
     image: "images/colored-glasses.jpg"
     alt: "عینکهای رنگی"
